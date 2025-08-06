@@ -1,0 +1,307 @@
+@media (min-width:320px) and (max-width:575.98px){
+    /* common part start */
+    .common-text h2 { 
+        font-size: 30px; 
+    }
+    .common-text p { 
+        font-size: 13px; 
+        line-height: 22px; 
+        width: auto; 
+    }
+    /* common part end */
+    /* navbar part start */
+    #navbar .nav-item a { 
+        font-size: 15px; 
+        text-align: center; 
+        color: #fff;
+    }
+    #navbar .nav-item a:hover{
+        color: #fff;
+    }
+    .navbar-collapse { 
+        align-items: center;
+        background: #5956E8;
+    }
+    #navbar .nav-btn{
+        text-align: center;
+    }
+    #navbar .nav-btn a {
+        padding: 6px 13px;
+        background-color: #fff; 
+        color: #5956E8; 
+        margin: 10px 0; 
+        font-size: 14px;
+    }
+    #navbar .nav-btn a:hover{
+        box-shadow: none;
+        border: none;
+    }
+    /* navbar part end */
+    /* banner part start */
+    #banner {
+        padding: 50px 0; 
+    }
+    #banner h1 { 
+        font-size: 26px; 
+    }
+    #banner p { 
+        font-size: 12px; 
+        padding-top: 0px;
+        padding-bottom: 15px;
+        line-height: 22px;
+    }
+    #banner .banner-left .banner-btn a {
+        padding: 6px 12px; 
+        font-size: 14px; 
+    }
+    #banner .banner-left .banner-btn a:hover{
+        display: none;
+    }
+    #banner .banner-right img{  
+            width: 100%; 
+            text-align: center;
+        } 
+    /* banner part end */
+    /* service part start */
+    #service {
+        padding: 50px 0 40px 0;
+    }
+    #service .service-details {
+        padding: 20px 20px; 
+        margin-bottom: 20px;
+    }
+    #service .service-details h2 { 
+        font-size: 20px; 
+        margin-top: 20px;
+        margin-bottom: 10px;
+    }
+    #service .service-details p { 
+        font-size: 13px;  
+    }
+    #service .service-details:hover{
+        box-shadow: none;
+    }
+    #service .common-text p {
+        padding-bottom: 20px;
+    }
+    #service .service-details i{ 
+        background-color: #5956E8; 
+        color: #fff;
+    }
+    /* service part end */
+
+    /* portfolio part start */
+    #portfolio {
+        padding-bottom: 50px;
+    }
+    .nav-tabs .nav-link {
+        margin-top: 7px;
+        margin-bottom: 7px; 
+        color: #5956E8; 
+        font-size: 13px; 
+    }
+    .nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active {
+        color: #5956E8; 
+    }
+    .tab-image:hover .tab-text{
+        background-color: #5956E8;
+        color: #fff;
+    }
+    .tab-text:hover h2{
+        color: #fff;
+    }
+    .tab-text:hover p{
+        color: #ffff;
+    }
+    .tab-text:hover i{
+        color: #fff;
+    }
+    .tab-image .tab-text {
+        padding: 10px;
+        width: 135px;
+        opacity: 1;
+        visibility: visible;
+    }
+    .tab-text h2 { 
+        font-size: 13px; 
+        margin-bottom: 0;
+    }
+    .tab-text p { 
+        font-size: 10px; 
+    }
+    .tab-text { 
+        top: 80%; 
+    }
+    /* portfolio part end */
+
+    /* team part start */
+    #team .team-details .text-part{
+        position: absolute;
+        top: 70%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        background-color: transparent;
+        padding: 10px;
+        border-radius: 10px;
+        transition: .4s;
+        opacity: 1;
+    }
+    #team .team-details:hover .text-part{
+        background-color:transparent ;
+        padding: 30px;
+    }
+    #team .team-details:hover .team-text .text-part h2{
+        color: #ffff;
+    }
+    #team .team-details:hover .team-text .text-part p{
+        color: #ffff;
+    }
+    #team .team-details .team-text .text-part h2 { 
+        font-size: 12px; 
+    }
+    #team .team-details .team-text .text-part p { 
+        font-size: 10px; 
+    }
+    #team .slick-dots {
+        position: absolute;
+        display: flex;
+        text-align: center;
+        margin-left: 45%; 
+        transform: translateX(-50%);
+        background: transparent;  
+        margin-top: 30px;
+    }
+    /* team part end */
+
+
+    /* news part start */
+    #news {
+        padding-bottom: 50px;
+    }
+    #news .news-details {
+        padding: 19px 19px 19px 19px; 
+        margin-top: 10px; 
+    }
+    #news .news-details h2 { 
+        font-size: 16px; 
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    #news .news-details p { 
+        font-size: 13px; 
+    }
+    #news .news-details:hover{
+        background: none;
+    }
+    #news .news-details:hover a{
+        background: none;
+        border: transparent; 
+    }
+    #news .news-details a { 
+        font-size: 13px; 
+    }
+    /* news part end */
+
+    /* customer part start */
+    #customer .customer-details {
+        padding: 43px; 
+    }
+    #customer .slick-current .customer-details{ 
+        background:#fff;
+    }
+    #customer .customer-details p { 
+        font-size: 13px; 
+        line-height: 22px;
+        width: auto;
+        margin-bottom: 10px;
+    }
+    #customer .customer-details .star I { 
+        margin-right: 0px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    #customer .customer-details h3 { 
+        font-size: 16px; 
+    }
+    #customer .customer-details h4 { 
+        font-size: 14px; 
+        margin-top: 0px;
+    }
+    #customer .slick-dots {
+        position: absolute;
+        display: flex;
+        text-align: center;
+        margin-left: 45%; 
+        transform: translateX(-50%);
+        background: transparent;  
+        margin-top: 30px;
+    }
+    /* customer part end */
+
+    /* footer part start */ 
+    #footer {
+        padding: 50px 0; 
+    }
+    #footer .footer-details p { 
+        font-size: 13px; 
+        width: auto;
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+    #footer .d-flex {
+        display: block !important;
+    }
+    #footer .footer-details .d-flex {
+        display: flex !important; 
+        justify-content: center;
+    }
+    #footer .footer-details .footer-icon i {
+        width: 30px;
+        height: 30px;
+        line-height: 30px; 
+        margin-right: 14px; 
+        font-size: 16px;
+    }
+    #footer .footer-details .footer-icon2 i {
+        width: 30px;
+        height: 30px;
+        line-height: 30px; 
+        margin-right: 14px; 
+        font-size: 16px;
+    }
+    #footer .footer-details .footer-icon3{
+        width: 30px;
+        height: 30px;
+        line-height: 30px; 
+        margin-right: 14px; 
+        font-size: 16px;
+    }
+    #footer .footer-details .footer-icon3 i{
+        font-size: 16;
+    }
+    #footer .footer-details .footer-icon:hover i{
+        background:#fff;
+    }
+    #footer .footer-details .footer-icon2:hover i{
+        background:#fff;
+    }
+    #footer .footer-details .footer-icon3:hover{
+        background:#fff;
+    }
+    #footer .footer-details  {
+        margin-top: 20px;
+        text-align:center ;
+    }
+    #footer .footer-details h2 { 
+        font-size: 16px; 
+        margin-bottom: 10px; 
+    }
+    #footer .footer-details li a { 
+        font-size: 13px; 
+        margin-bottom: 0px; 
+    }
+    #footer .footer-details li:hover a{
+        color:#5D5D5D ;
+    }
+    /* footer part end */
+}
